@@ -21,7 +21,7 @@ footer: null
         <div class="side-panel">
             <p>
                 I am a Software Engineering Ph.D. student at Carnegie Mellon University.
-                My research interests are in Formal Methods and Software Engineering with applications to Distributed Systems and Cyber Physical Systems.
+                My research uses compositional techniques to scale formal verification and other formal analyses to complex systems, especially distributed systems.
             </p>
             <ul class="social-media-list">
                 <li>
@@ -32,8 +32,8 @@ footer: null
                     <a href="https://scholar.google.com/citations?user=UOf7BfgAAAAJ&hl=en">Google Scholar</a>
                 </li>
                 <li>
-                    <a href="https://www.twitter.com/IanDardik">
-                        <span class="username">Twitter</span>
+                    <a href="https://www.linkedin.com/in/ian-dardik-a96054139/">
+                        <span class="username">LinkedIn</span>
                     </a>
                     &#8226;
                     <a href="https://github.com/iandardik">
@@ -162,8 +162,13 @@ footer: null
     <div class="wrapper sect">
         <h2>Service</h2>
         <p>
-            PC: <a href="https://iccps.acm.org/2025/wip-abstracts/index.html">ICCPS'25 Posters and Demos</a>,
-            <a href="https://etaps.org/2026/conferences/tacas/">TACAS'26 Artifact Evaluation</a>
+            Artifact Evaluation:
+            <a href="https://esweek.org/emsoft-artifact-evaluation-committee/">EMSOFT'26</a>,
+            <a href="https://etaps.org/2026/conferences/tacas/">TACAS'26</a>
+        </p>
+        <p>
+            PC:
+            <a href="https://iccps.acm.org/2025/wip-abstracts/index.html">ICCPS'25 Posters and Demos</a>
         </p>
     </div>
 
