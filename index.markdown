@@ -69,6 +69,20 @@ footer: null
                 </p>
             </li>
             <li>
+                <a href="https://etaps.org/2027/conferences/tacas/"><h4>Behavioral Robustness of Control Systems Under ω-Regular Specifications</h4></a>
+                <p>
+                    Krishnendu Chatterjee, <b>Ian Dardik</b>, Eunsuk Kang, Satya Prakash Nayak <br/>
+                    <i>TACAS 2027</i> (to appear)
+                </p>
+            </li>
+            <li>
+                <a href="https://etaps.org/2027/conferences/ifs/"><h4>Automated Identification of Unsafe Control Actions in STPA</h4></a>
+                <p>
+                    <b>Ian Dardik</b>, Yining She, Sam Procter, Keaton Hanna, Lutz Wrage, Eunsuk Kang <br/>
+                    <i>iFS 2027</i> (to appear)
+                </p>
+            </li>
+            <li>
                 <a href="assets/papers/constrained_ltl_icse25.pdf"><h4>Constrained LTL Specification Learning from Examples</h4></a>
                 <p>
                     Changjian Zhang, Parv Kapoor, <b>Ian Dardik</b>, Leyi Cui, Romulo Meira-Goes, David Garlan, Eunsuk Kang <br/>
@@ -124,6 +138,25 @@ footer: null
         <h2>Talks</h2>
         <ul>
             <li>
+                <a href="https://2026.mwpls.org/"><h4>Compositional Inductive Invariant Inference for Component-Based Parameterized Systems</h4></a>
+                <p>
+                    <i>Midwest Programming Languages Summit, November 2026</i> (Iowa City, IA, USA)
+                </p>
+            </li>
+            <li>
+                <a href=""><h4>Compositional Inductive Invariant Inference via Assume-Guarantee Reasoning</h4></a>
+                <p>
+                    <i>Khoury Talks @ Northeastern University, October 2026</i> (Boston, MA, USA)
+                </p>
+            </li>
+            <li>
+                <a href="https://zoom.us/rec/play/SAHHk_50TUYcRYwbFIRkLnxaQc1x49AS4tmaxsBOVEOZ9UDcgv1-88Ty8LTkImFizqVPynMa08V5SbKp.XbjdXtkBgTGUsxOP?eagerLoadZvaPages=&accessLevel=meeting&canPlayFromShare=true&from=share_recording_detail&continueMode=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Fzoom.us%2Frec%2Fshare%2F9R-v3UE0vu-pdQOkWqDomjaw5PbkktrHqEns9Zx6CKXhVTy-ZKcwfjc6oKm6vcYt.Kq_kJro6yxLwHmeQ">
+                    <h4>Fully Compositional Inductive Invariant Inference in TLA+</h4>
+                </a>
+                <i>TLA+ Foundation Presentation, September 2025</i> (Online) <br/>
+                <a href="https://discuss.tlapl.us/msg06490.html"><h5>Event Notification</h5></a>
+            </li>
+            <li>
                 <a href="https://fmcad.org/FMCAD24/program/"><h4>Recomposition: A New Technique for Efficient Compositional Verification</h4></a>
                 <p>
                     <i>FMCAD 2024</i> (Prague, Czech Republic)
@@ -162,13 +195,17 @@ footer: null
     <div class="wrapper sect">
         <h2>Service</h2>
         <p>
-            Artifact Evaluation:
+            Artifact Evaluation PC:
+            <a href="https://etaps.org/2027/conferences/tacas/">TACAS'27</a>,
             <a href="https://esweek.org/emsoft-artifact-evaluation-committee/">EMSOFT'26</a>,
             <a href="https://etaps.org/2026/conferences/tacas/">TACAS'26</a>
         </p>
         <p>
-            PC:
-            <a href="https://iccps.acm.org/2025/wip-abstracts/index.html">ICCPS'25 Posters and Demos</a>
+            Posters and Demos PC:
+            <a href="https://iccps.acm.org/2025/wip-abstracts/index.html">ICCPS'25</a>
+        </p>
+        <p>
+            Co-chair for CMU's <a href="https://s3d.cmu.edu/events/sssg.html">SSSG</a> Software Research Seminar (2024-2026)
         </p>
     </div>
 
